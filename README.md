@@ -24,7 +24,7 @@ Test set = 20% held out and stratified. Mean ± std over 3 seeds. Decision thres
 | Gradient boosting | −0.001 | −0.001 | −0.038 |
 | PyTorch MLP | −0.000 | −0.001 | −0.042 |
 
-![Reliability diagram](reports/figures/calibration.png)
+A full run also writes per-group detail (`reports/fairness_detail_seed0.json`), all metrics (`reports/metrics.json`) and a reliability diagram (`reports/figures/calibration.png`).
 
 ### What the evaluation shows
 
