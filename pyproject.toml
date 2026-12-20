@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crisk"
+version = "0.1.0"
+description = "Credit-default modelling with a PyTorch tabular MLP and a responsible-AI evaluation suite"
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas", "scikit-learn>=1.3", "torch>=2.1", "pyyaml", "matplotlib"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+crisk-train = "crisk.train:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
